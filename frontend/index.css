@@ -18,3 +18,19 @@
     padding: 4px;
     margin-bottom: 10px;
 }
+#navbar {
+    border-style: solid;
+    text-align: center;
+    background-color: bisque;
+    margin-bottom: 5%;
+    padding: 10px;
+
+}
+#navbar a{
+    padding: 10px;
+    text-decoration: none;
+    color: black;
+}
+body {
+    margin:0px;
+}
